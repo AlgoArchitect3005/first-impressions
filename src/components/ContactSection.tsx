@@ -50,10 +50,9 @@ const ContactSection = () => {
 
         {/* Footer */}
         <div className="mt-16 text-center text-muted-foreground">
-          <p className="flex items-center justify-center gap-2">Made by Ishan Gupta<ChevronRight className="w-4 h-4 text-accent fill-accent animate-pulse" /> by Ishan Gupta
+          <p className="flex items-center justify-center gap-2">
+            Made with <span className="text-accent">♥</span> by Ishan Gupta
           </p>
-          <p className="mt-2 text-sm">
-        </p>
         </div>
       </div>
     </section>;
