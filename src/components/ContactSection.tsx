@@ -1,12 +1,12 @@
-import { Mail, Send, Sparkles, Heart } from "lucide-react";
-
+import { Mail, Send, Sparkles, ChevronRight } from "lucide-react";
 const ContactSection = () => {
-  return (
-    <section id="contact" className="py-24 relative bg-secondary/30">
+  return <section id="contact" className="py-24 relative bg-secondary/30">
       {/* Background decoration */}
       <div className="absolute inset-0 bg-gradient-hero" />
       <div className="absolute top-10 left-10 w-32 h-32 bg-primary/10 rounded-full blur-2xl animate-float" />
-      <div className="absolute bottom-10 right-10 w-40 h-40 bg-accent/10 rounded-full blur-2xl animate-float" style={{ animationDelay: "1.5s" }} />
+      <div className="absolute bottom-10 right-10 w-40 h-40 bg-accent/10 rounded-full blur-2xl animate-float" style={{
+      animationDelay: "1.5s"
+    }} />
 
       <div className="container mx-auto px-4 relative z-10">
         {/* Section header */}
@@ -32,10 +32,7 @@ const ContactSection = () => {
 
             {/* Email */}
             <p className="text-muted-foreground mb-2">Send me an email at</p>
-            <a
-              href="mailto:ishanguptajbp@gmail.com"
-              className="inline-flex items-center gap-3 text-xl md:text-2xl font-bold text-gradient hover:opacity-80 transition-opacity group"
-            >
+            <a href="mailto:ishanguptajbp@gmail.com" className="inline-flex items-center gap-3 text-xl md:text-2xl font-bold text-gradient hover:opacity-80 transition-opacity group">
               ishanguptajbp@gmail.com
               <Send className="w-5 h-5 text-primary group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
             </a>
@@ -53,14 +50,12 @@ const ContactSection = () => {
 
         {/* Footer */}
         <div className="mt-16 text-center text-muted-foreground">
-          <p className="flex items-center justify-center gap-2">
-            Made with <Heart className="w-4 h-4 text-accent fill-accent animate-pulse" /> by Ishan Gupta
+          <p className="flex items-center justify-center gap-2">Made by Ishan Gupta<ChevronRight className="w-4 h-4 text-accent fill-accent animate-pulse" /> by Ishan Gupta
           </p>
-          <p className="mt-2 text-sm">© 2024 All Rights Reserved</p>
+          <p className="mt-2 text-sm">
+        </p>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default ContactSection;
